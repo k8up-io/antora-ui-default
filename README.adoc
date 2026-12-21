@@ -19,6 +19,14 @@
 :url-nvm-install: {url-nvm}#installation
 :url-source-maps: https://developer.mozilla.org/en-US/docs/Tools/Debugger/How_to/Use_a_source_map
 
+[IMPORTANT]
+====
+*This repository is no longer maintained.* The K8up UI is built in https://github.com/vshn/antora-ui[vshn/antora-ui], which publishes it as `ui-bundle-k8up.zip` on every release, together with the other VSHN brands.
+
+docs.k8up.io already uses it. To move a playbook, replace the bundle URL with the current release, for example `https://github.com/vshn/antora-ui/releases/download/v3.3.0/ui-bundle-k8up.zip`.
+Old release downloads from this repository keep working.
+====
+
 image:{img-ci-status}[CI Status (GitLab CI), link={url-ci-pipelines}]
 
 This project is an archetype that demonstrates how to produce a UI bundle that can be used by {url-antora}[Antora] to generated a documentation site.
